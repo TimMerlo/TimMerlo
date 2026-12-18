@@ -6,6 +6,12 @@ I work in **air cargo and aircraft parts logistics** and build **AI automations 
 - 🛠 n8n · Make.com · Zapier · Claude API · Supabase (PostgreSQL, pgvector) · Python · JavaScript · SQL
 - 🌍 Baku, Azerbaijan (UTC+4) · open to remote work
 
+## About me (1:45 video)
+
+https://github.com/user-attachments/assets/d7adc169-c9b8-4479-8847-feb3ff3f2ded
+
+My experience, what I build, measured results and how I work. AI voice.
+
 ## Portfolio projects
 
 All projects run end to end in my own n8n or Make account and use **fake demo data**. Each README shows the measured results. The SLI Generator is based on a task from my daily work.
