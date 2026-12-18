@@ -8,7 +8,7 @@ I work in **air cargo and aircraft parts logistics** and build **AI automations 
 
 ## About me (1:45 video)
 
-https://github.com/user-attachments/assets/d7adc169-c9b8-4479-8847-feb3ff3f2ded
+https://github.com/user-attachments/assets/e12351f2-95be-4f5a-bf41-3c7b0c2f12f4
 
 My experience, what I build, measured results and how I work. AI voice.
 
