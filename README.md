@@ -26,3 +26,9 @@ All projects run end to end in my own n8n or Make account and use **fake demo da
 | [AWB Email Agent](https://github.com/TimMerlo/awb-email-agent-make) | Reads a customer's "Where is my cargo?" email, finds the AWB even when written messily, looks up the shipment and drafts a reply; 4/4 test emails correct | Make.com, Make AI, Data store, Webhooks |
 | [AWB Email Agent (Zapier version)](https://github.com/TimMerlo/awb-email-agent-zapier) | Same task rebuilt in Zapier: AI extracts the AWB, Zapier Tables lookup, AI drafts the reply into a review table; 4/4 test emails correct, with a Make vs Zapier comparison | Zapier, AI by Zapier, Zapier Tables, Webhooks |
 | [Weekly Logistics KPI Report](https://github.com/TimMerlo/logistics-kpi-report-n8n) | SQL views + Claude summary + chart, sent to Telegram every Monday | n8n, Supabase SQL, Claude |
+
+## Practice project
+
+| Project | What it does | Stack |
+|---|---|---|
+| [Document Request Tracker](https://github.com/TimMerlo/airtable-document-tracker) | Airtable base for a made-up document office: linked tables, a "due today" view, a status board, one automation and a written guide for a new assistant | Airtable |
